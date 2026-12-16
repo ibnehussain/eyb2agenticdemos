@@ -1,7 +1,7 @@
 ---
 # React to a GitHub event and write one thing back.
 # NEW: on.issues trigger, safe-outputs (add-labels), allowed list, max, timeout-minutes
-description: Labels each new issue. Level 2 of 10.
+description: Labels each new issue.
 on:
   issues:
     types: [opened]
