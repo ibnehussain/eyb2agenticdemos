@@ -4,7 +4,8 @@ A lightweight Flask weather dashboard that uses the [Open-Meteo](https://open-me
 
 The page provides a city search, weather condition icon, temperature, humidity, wind speed, and a dynamic theme based on the reported conditions.
 
-## Features
+## Features and enhancements
+
 
 - City geocoding through Open-Meteo
 - Current temperature, humidity, wind speed, and condition
@@ -16,7 +17,7 @@ The page provides a city search, weather condition icon, temperature, humidity, 
 
 ## Technology
 
-- Python 3.9+
+- Python 3.9 or higher
 - Flask
 - Requests
 - Open-Meteo Geocoding and Forecast APIs
