@@ -1,7 +1,7 @@
 ---
 # Give the user feedback and talk back.
 # NEW: on.reaction, on.status-comment, safe-outputs.add-comment (max, hide-older-comments), noop
-description: Asks for missing details on a new issue. Level 3 of 10.
+description: Asks for missing details on a new issue.
 on:
   issues:
     types: [opened]
