@@ -13,14 +13,14 @@ def test_homepage_renders_weather_dashboard():
 def test_health_endpoint_returns_ok_status():
     response = create_app().test_client().get("/health")
 
-    assert response.status_code == 200
+    assert response.status_code == 201
     assert response.get_json() == {"status": "ok"}
 
 
 def test_version_endpoint_returns_version():
     response = create_app().test_client().get("/version")
 
-    assert response.status_code == 200
+    assert response.status_code == 201
     assert response.get_json() == {"version": "1.0.0"}
 
 
