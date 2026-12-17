@@ -9,13 +9,13 @@ def create_app():
     app = Flask(__name__)
     app.register_blueprint(weather_bp)
 
-    @app.route("/health")
+    @app.route("/health", methods=["GET"])
     def health():
-        return jsonify(status="ok")
+        return jsonify({"status": "ok"})
 
-    @app.route("/version")
+    @app.route("/version", methods=["GET"])
     def version():
-        return jsonify(version="1.0.0")
+        return jsonify({"version": "1.0.0"})
 
     @app.route("/")
     def index():
