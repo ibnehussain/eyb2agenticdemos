@@ -6,7 +6,7 @@
 # provide read access to job logs and security results.
 # The permissions grant only the reads needed for investigation plus Copilot workflow execution.
 # The safe outputs allow at most one PR comment or one no-op when no PR can be identified.
-description: Explains why CI failed on a pull request. Level 5 of 10.
+description: Explains why CI failed on a pull request.
 # Run after CI completes, but only investigate failed runs.
 on:
   workflow_run:

@@ -28,8 +28,8 @@ The page provides a city search, weather condition icon, temperature, humidity, 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ibnehussain/agenticweatherapp.git
-cd agenticweatherapp
+git clone https://github.com/ibnehussain/eyb2agenticdemos.git
+cd eyb2agenticdemos
 ```
 
 ### 2. Create and activate a virtual environment
